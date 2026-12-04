@@ -1,0 +1,15 @@
+# Токены ботов, пароли базы, ключ шифрования — никогда не коммитим.
+# Образец настроек лежит рядом: .env.example
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Данные и логи
+*.log
+dumps/
